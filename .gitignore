@@ -1,0 +1,10 @@
+# Mengabaikan virtual environment Python
+backend/venv/
+backend/__pycache__/
+
+# Mengabaikan node_modules Frontend
+frontend/node_modules/
+
+# Mengabaikan file kredensial/rahasia
+*.env
+*.json
